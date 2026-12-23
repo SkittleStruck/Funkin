@@ -140,7 +140,7 @@ class Save implements ConsoleClass
       mobileOptions: {
         // Reasonable defaults.
         screenTimeout: false,
-        controlsScheme: FunkinHitboxControlSchemes.Arrows,
+        controlsScheme: FunkinHitboxControlSchemes.FourLanes,
         noAds: false
       },
       #end
