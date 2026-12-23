@@ -44,7 +44,7 @@ class FunkinHint extends FunkinButton
    * - The third value corresponds to the duration it'll take to tween between the two values.
    */
   static final HINT_ALPHA_STYLE:Map<FunkinHintAlphaStyle, Array<Float>> = [
-    INVISIBLE_TILL_PRESS => [0.3, 0.00001, 0.01],
+    INVISIBLE_TILL_PRESS => [0.3, 0.08, 0.08],
     VISIBLE_TILL_PRESS => [0.4, 0.2, 0.08]
   ];
 
