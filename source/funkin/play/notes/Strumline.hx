@@ -153,7 +153,7 @@ class Strumline extends FlxSpriteGroup
   var notesVwoosh:FlxTypedSpriteGroup<NoteSprite>;
   var holdNotesVwoosh:FlxTypedSpriteGroup<SustainTrail>;
   final noteStyle:NoteStyle;
-  var noteSpacingScale:Float = 1;
+  var noteSpacingScale:Float = #if mobile 0.85 #else 1.0 #end;
 
   /**
    * The scale of the strumline. Use this to resize it rather than setting the scale directly.
